@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ColorCraft - Color Palette Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>ColorCraft</h1>
+        <p>Discover Your Perfect Color Combination</p>
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+            <h2>Color Palette Generator</h2>
+            <p>Create beautiful color combinations for your designs.</p>
+        </section>
+
+        <section class="controls">
+
+            <label for="category">Choose Color Category:</label>
+
+            <select id="category">
+                <option value="random">Random Colors</option>
+                <option value="pastel">Pastel Colors</option>
+                <option value="dark">Dark Colors</option>
+                <option value="bright">Bright Colors</option>
+            </select>
+
+            <button class="generate-btn" onclick="generateColors()">
+                Generate Palette
+            </button>
+
+        </section>
+
+        <section class="palette" id="palette">
+
+            <div class="color-card">
+                <div class="color-box" id="color1"></div>
+                <p id="hex1">#3498DB</p>
+                <div class="card-buttons">
+                    <button onclick="copyColor('hex1')">Copy</button>
+                    <button onclick="toggleLock(1)" id="lock1">Lock</button>
+                    <button onclick="addFavorite('hex1')">♥</button>
+                </div>
+            </div>
+
+            <div class="color-card">
+                <div class="color-box" id="color2"></div>
+                <p id="hex2">#E74C3C</p>
+                <div class="card-buttons">
+                    <button onclick="copyColor('hex2')">Copy</button>
+                    <button onclick="toggleLock(2)" id="lock2">Lock</button>
+                    <button onclick="addFavorite('hex2')">♥</button>
+                </div>
+            </div>
+
+            <div class="color-card">
+                <div class="color-box" id="color3"></div>
+                <p id="hex3">#2ECC71</p>
+                <div class="card-buttons">
+                    <button onclick="copyColor('hex3')">Copy</button>
+                    <button onclick="toggleLock(3)" id="lock3">Lock</button>
+                    <button onclick="addFavorite('hex3')">♥</button>
+                </div>
+            </div>
+
+            <div class="color-card">
+                <div class="color-box" id="color4"></div>
+                <p id="hex4">#F1C40F</p>
+                <div class="card-buttons">
+                    <button onclick="copyColor('hex4')">Copy</button>
+                    <button onclick="toggleLock(4)" id="lock4">Lock</button>
+                    <button onclick="addFavorite('hex4')">♥</button>
+                </div>
+            </div>
+
+            <div class="color-card">
+                <div class="color-box" id="color5"></div>
+                <p id="hex5">#9B59B6</p>
+                <div class="card-buttons">
+                    <button onclick="copyColor('hex5')">Copy</button>
+                    <button onclick="toggleLock(5)" id="lock5">Lock</button>
+                    <button onclick="addFavorite('hex5')">♥</button>
+                </div>
+            </div>
+
+        </section>
+
+        <p id="message"></p>
+
+        <section class="favorites-section">
+            <h2>My Favorite Colors ♥</h2>
+            <div class="favorites" id="favorites">
+                <p class="empty-message">No favorite colors yet.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 ColorCraft. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
